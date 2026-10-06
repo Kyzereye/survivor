@@ -1,0 +1,77 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.layoutWithSidebar {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+}
+
+.mainWithSidebar {
+  flex: 1;
+  min-width: 0;
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.5rem;
+  background: var(--header-bg, #1a1a2e);
+  border-bottom: 1px solid var(--border, #333);
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--brand, #e94560);
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--brand-hover, #ff6b6b);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.nav a {
+  color: var(--nav-link, #eee);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: var(--brand, #e94560);
+}
+
+.logoutBtn {
+  background: transparent;
+  border: 1px solid var(--border, #555);
+  color: var(--nav-link, #eee);
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.logoutBtn:hover {
+  border-color: var(--brand, #e94560);
+  color: var(--brand, #e94560);
+}
+
+.main {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}

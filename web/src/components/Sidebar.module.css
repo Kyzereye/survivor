@@ -1,0 +1,54 @@
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--header-bg, #1a1a2e);
+  border-right: 1px solid var(--border, #333);
+  padding: 1.25rem 0.75rem;
+}
+
+.brand {
+  display: block;
+  padding: 0 0.75rem 1.25rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--brand, #e94560);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border, #333);
+  margin-bottom: 1rem;
+}
+
+.brand:hover {
+  color: var(--brand-hover, #ff6b6b);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.footer {
+  padding-top: 1rem;
+  margin-top: auto;
+  border-top: 1px solid var(--border, #333);
+}
+
+.logoutBtn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid var(--border, #555);
+  color: var(--nav-link, #eee);
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.logoutBtn:hover {
+  border-color: var(--brand, #e94560);
+  color: var(--brand, #e94560);
+}

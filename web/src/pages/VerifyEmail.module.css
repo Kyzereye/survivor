@@ -1,0 +1,41 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 380px;
+  padding: 2rem;
+  background: var(--card-bg, #252535);
+  border-radius: 12px;
+  border: 1px solid var(--border, #333);
+}
+
+.card h1 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.75rem;
+}
+
+.message {
+  color: var(--text-muted, #999);
+  margin: 0 0 1rem;
+}
+
+.success {
+  color: var(--password-met, #4caf50);
+  margin: 0 0 1rem;
+}
+
+.error {
+  color: var(--error, #e94560);
+  margin: 0 0 1rem;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 0.5rem;
+}

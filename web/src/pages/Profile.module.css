@@ -1,0 +1,144 @@
+.profile {
+  width: 100%;
+}
+
+.profileContent {
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.pageHeader h1 {
+  margin: 0;
+}
+
+.section {
+  padding: 1.25rem;
+  background: var(--card-bg, #252535);
+  border-radius: 8px;
+  border: 1px solid var(--border, #333);
+  margin-bottom: 1rem;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+}
+
+.form {
+  margin: 0;
+}
+
+.form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 500;
+  color: var(--text, #eee);
+  margin-bottom: 1rem;
+}
+
+.form label:last-child {
+  margin-bottom: 0;
+}
+
+.form input[type='email'],
+.form input[type='text'],
+.form input[type='tel'] {
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--border, #555);
+  border-radius: 6px;
+  background: var(--input-bg, #1a1a2e);
+  color: var(--text, #eee);
+}
+
+.form input:focus {
+  outline: none;
+  border-color: var(--brand, #e94560);
+}
+
+.hint {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--text-muted, #999);
+}
+
+.dl {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+}
+
+.dl dt {
+  color: var(--text-muted, #999);
+  font-weight: 500;
+}
+
+.dl dd {
+  margin: 0;
+}
+
+.checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.checkboxRow {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.5rem !important;
+  margin-bottom: 0 !important;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.checkboxRow input {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+.actions {
+  margin-top: 0.5rem;
+}
+
+.actionButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.error {
+  color: var(--error, #e94560);
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+}
+
+.success {
+  color: var(--password-met, #4caf50);
+  font-size: 0.9rem;
+  margin: -0.75rem 0 1rem;
+}
+
+.loading {
+  color: var(--text-muted, #999);
+  margin: 0;
+}
+
+.dangerHint {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+  color: var(--text-muted, #999);
+}

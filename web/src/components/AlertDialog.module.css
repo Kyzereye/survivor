@@ -1,0 +1,91 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.dialog {
+  width: 100%;
+  max-width: 400px;
+  padding: 1.5rem;
+  background: var(--card-bg, #252535);
+  border: 1px solid var(--border, #333);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+}
+
+.message {
+  margin: 0 0 1.25rem;
+  color: var(--text, #eee);
+  line-height: 1.5;
+}
+
+.message a {
+  color: var(--brand, #e94560);
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.checkboxRow input {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actionRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.fieldLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin: 0 0 1rem;
+  font-weight: 500;
+  color: var(--text, #eee);
+}
+
+.fieldInput {
+  padding: 0.6rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid var(--border, #555);
+  border-radius: 6px;
+  background: var(--input-bg, #1a1a2e);
+  color: var(--text, #eee);
+}
+
+.fieldInput:focus {
+  outline: none;
+  border-color: var(--brand, #e94560);
+}
+
+.error {
+  margin: 0 0 1rem;
+  color: var(--error, #e94560);
+  font-size: 0.9rem;
+}
